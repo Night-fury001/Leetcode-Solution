@@ -52,6 +52,7 @@
 |  |
 | ------- |
 | [0367-valid-perfect-square](https://github.com/Night-fury001/Leetcode-Solution/tree/master/0367-valid-perfect-square) |
+| [0412-fizz-buzz](https://github.com/Night-fury001/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [3492-maximum-containers-on-a-ship](https://github.com/Night-fury001/Leetcode-Solution/tree/master/3492-maximum-containers-on-a-ship) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Night-fury001/Leetcode-Solution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Binary Search
@@ -66,6 +67,7 @@
 | [0020-valid-parentheses](https://github.com/Night-fury001/Leetcode-Solution/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Night-fury001/Leetcode-Solution/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Night-fury001/Leetcode-Solution/tree/master/0032-longest-valid-parentheses) |
+| [0412-fizz-buzz](https://github.com/Night-fury001/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Night-fury001/Leetcode-Solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Night-fury001/Leetcode-Solution/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Night-fury001/Leetcode-Solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -73,6 +75,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Night-fury001/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [3498-reverse-degree-of-a-string](https://github.com/Night-fury001/Leetcode-Solution/tree/master/3498-reverse-degree-of-a-string) |
 ## Array
 |  |
